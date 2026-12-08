@@ -1,0 +1,5 @@
+# Packages the app and its tests use. Versions are the ones the tests were run with
+# (Python 3.9). SQLite comes with Python.
+streamlit==1.50.0
+pandas==2.3.3
+pytest==8.4.2

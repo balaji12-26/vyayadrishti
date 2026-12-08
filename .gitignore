@@ -1,0 +1,26 @@
+# Bills saved on this computer. Never commit or share these.
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Folders that may hold real bills, bill photos or certificates
+bills/
+bill_photos/
+real_bills/
+certificates/
+deck_preview/
+
+# Documents, decks and images (certificates, screenshots, bill photos, slides)
+*.pptx
+*.pdf
+*.png
+*.jpg
+*.jpeg
+
+# Local tooling and environments
+.venv/
+.claude/
+__pycache__/
+.pytest_cache/
+.DS_Store

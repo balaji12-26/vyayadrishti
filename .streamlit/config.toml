@@ -1,0 +1,12 @@
+# Keep the app on this machine only: no network or external URL.
+[server]
+address = "127.0.0.1"
+port = 8501
+headless = true
+
+[browser]
+gatherUsageStats = false
+
+# Hide Streamlit's own English "Deploy" button and developer menu.
+[client]
+toolbarMode = "minimal"

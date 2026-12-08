@@ -1,0 +1,5 @@
+month,days,conn,contracted,recorded,units,billing_unit,declared_off,prev_reading,pres_reading,mf,fixed_chg,energy_chg,duty,other_levies,arrears,late_fee,adjustments,total,quintals,synthetic
+2026-04,30,LT,75,70,20000,kWh,False,100000,120000,1,5625,134000,1200,0,0,0,0,140825,8000,True
+2026-07,31,LT,75,5,300,kWh,False,150000,150300,1,5625,2010,18,0,0,0,0,7653,,True
+2026-08,31,LT,75,70,850,kWh,False,150300,151150,1,5625,5695,51,0,0,0,0,11371,,True
+2026-09,30,LT,75,5,300,kWh,False,151150,151450,1,5625,2010,18,0,0,0,0,8653,,True
